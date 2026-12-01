@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>HECompanionPlantNetworkFix.Client</AssemblyName></PropertyGroup>
+  <ItemGroup><Reference Include="Barotrauma"><HintPath>$(GameDir)/Barotrauma.dll</HintPath><Private>false</Private></Reference></ItemGroup>
+</Project>

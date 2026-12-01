@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>HECompanionPlantNetworkFix.Server</AssemblyName><DefineConstants>$(DefineConstants);SERVER</DefineConstants></PropertyGroup>
+  <ItemGroup><Reference Include="DedicatedServer"><HintPath>$(GameDir)/DedicatedServer.dll</HintPath><Private>false</Private></Reference></ItemGroup>
+</Project>

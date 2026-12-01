@@ -1,0 +1,7 @@
+Hungry Europans – Companion Plant Network Fix
+
+Compatibility add-on for Barotrauma Companion Update 1.15.33.2 and Hungry Europans 2.0.50. It keeps both sides of a multiplayer game on the same native plant-event format when a stored vine limit differs from the prefab. Plant growth, produce and save data retain their existing settings.
+
+Requires Hungry Europans (Workshop item 2954998725). Enable this add-on after Hungry Europans on the Windows server and client. Restart both ends before joining and approve the native plugin through Barotrauma if prompted. Disable any earlier RC1 package before use.
+
+Very large, edited legacy vine states can exceed the native format. The server reports these states instead of transmitting an offset that wraps. Linux and other game or Hungry Europans versions are outside this release's support scope.

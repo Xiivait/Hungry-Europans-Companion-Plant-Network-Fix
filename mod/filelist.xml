@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Hungry Europans - Companion Plant Network Fix" corepackage="false" modversion="0.1.1" gameversion="1.15.33.2">
+  <Dependency identifier="hungryeuropans" names="Hungry Europans" ids="2954998725" isoptional="false" />
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
+</contentpackage>

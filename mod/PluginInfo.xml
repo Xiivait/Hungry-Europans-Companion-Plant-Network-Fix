@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo notSyncedInMultiplayer="false">
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/HECompanionPlantNetworkFix.Client.dll" Platforms="Windows" Targets="Client" />
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/HECompanionPlantNetworkFix.Server.dll" Platforms="Windows" Targets="Server" />
+</PluginInfo>
